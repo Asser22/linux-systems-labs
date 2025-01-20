@@ -1,0 +1,2 @@
+What's your name?
+Hello, Asser! Welcome to the world of shell scripting.
