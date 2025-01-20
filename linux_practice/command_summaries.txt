@@ -1,0 +1,11 @@
+# Convert lowercase to uppercase
+$ echo "hello world" | tr 'a-z' 'A-Z'
+HELLO WORLD
+
+# Remove all vowels from a text
+$ echo "hello world" | tr -d 'aeiou'
+hll wrld
+
+# Replace spaces with dashes
+$ echo "hello world" | tr ' ' '-'
+hello-world
