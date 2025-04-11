@@ -1,0 +1,20 @@
+[2025-04-10 19:03:29] [Thread 57071] Simulated delay of 0 seconds and 164 milliseconds.
+[2025-04-10 19:03:30] [Thread 57072] Simulated delay of 0 seconds and 85 milliseconds.
+[2025-04-10 19:03:30] [Thread 57071] Simulated delay of 0 seconds and 72 milliseconds.
+[2025-04-10 19:03:30] [Thread 57072] Sum of numbers < 370 is 68265
+[2025-04-10 19:03:31] [Thread 57071] Simulated delay of 0 seconds and 225 milliseconds.
+[2025-04-10 19:03:31] [Thread 57072] Simulated delay of 0 seconds and 166 milliseconds.
+[2025-04-10 19:03:31] [Thread 57071] Log message 1
+[2025-04-10 19:03:32] [Thread 57072] Simulated delay of 0 seconds and 130 milliseconds.
+[2025-04-10 19:03:32] [Thread 57071] Sum of numbers < 827 is 341551
+[2025-04-10 19:03:33] [Thread 57072] Simulated delay of 0 seconds and 249 milliseconds.
+[2025-04-10 19:03:37] [Thread 57075] Log message 1
+[2025-04-10 19:03:37] [Thread 57074] Simulated delay of 0 seconds and 35 milliseconds.
+[2025-04-10 19:03:37] [Thread 57075] Simulated delay of 0 seconds and 54 milliseconds.
+[2025-04-10 19:03:38] [Thread 57074] Simulated delay of 0 seconds and 34 milliseconds.
+[2025-04-10 19:03:38] [Thread 57075] Log message 2
+[2025-04-10 19:03:38] [Thread 57074] Log message 3
+[2025-04-10 19:03:39] [Thread 57075] Sum of numbers < 36 is 630
+[2025-04-10 19:03:39] [Thread 57074] Log message 4
+[2025-04-10 19:03:39] [Thread 57075] Sum of numbers < 314 is 49141
+[2025-04-10 19:03:39] [Thread 57074] Sum of numbers < 438 is 95703
