@@ -1,0 +1,8 @@
+#ifndef HTTP_PROXY_H
+#define HTTP_PROXY_H
+
+/// Entry point for a worker thread to handle one client connection.
+/// The argument is a pointer to a malloc’d int containing the client socket.
+extern void handle_client_request_thread(void *arg);
+
+#endif
