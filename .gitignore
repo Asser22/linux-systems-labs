@@ -1,0 +1,7 @@
+*.o
+M4lab/input_main
+M4lab/test_input
+M6/setuid_demo
+M9-version1/request_server
+Final/proxy_server/http_proxy
+Final/proxy_server/proxy_server
